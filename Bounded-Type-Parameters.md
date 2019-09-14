@@ -2,7 +2,7 @@ There may be times when you want to restrict the types that can be used as type 
 
 Bounded means “restricted“, we can restrict types that can be accepted by a method. For example, we can specify that a method accepts a type and all its subclasses (upper bound) or a type all its superclasses (lower bound).
 
-To declare an upper bounded (subclasses) type we use the keyword extends after the type followed by the upper bound that we want to use. For example:
+To declare an upper bounded (subclasses) type we use the keyword **_extends_** after the type followed by the upper bound that we want to use. For example:
 
 ```java
 public <T extends Number> List<T> fromArrayToList(T[] a) {
@@ -12,7 +12,7 @@ public <T extends Number> List<T> fromArrayToList(T[] a) {
 
 The keyword extends is used here to mean that the type T extends the upper bound in case of a class or implements an upper bound in case of an interface.
 
-To declare an lower bound type (superclasses) 
+To declare an lower bound type (superclasses) we use the keyword **_super_** after the type
 ***
 
 
