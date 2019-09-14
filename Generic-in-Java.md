@@ -1,8 +1,3 @@
-## References:
-
-* https://docs.oracle.com/javase/tutorial/java/generics/index.html
-* https://www.baeldung.com/java-generics
-
 #  Introduction
 
 A generic type is a generic class or interface that is parameterized over types. Type parameters provide a way for you to re-use the same code with different inputs.
@@ -87,3 +82,7 @@ To instantiate this class, use the new keyword, as usual, but place <Integer> be
 Box<Integer> integerBox = new Box<Integer>();
 ```
 
+## References:
+
+* https://docs.oracle.com/javase/tutorial/java/generics/index.html
+* https://www.baeldung.com/java-generics
