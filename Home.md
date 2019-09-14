@@ -4,7 +4,7 @@ This page describes the next topics:
 
 * [Generic in Java](https://github.com/RichardDanielOliva/java-learning-wiki/wiki/Generic-in-Java)
   * Generic methods in Java
-  * Generics and Primitive Data Types
+  * [Generics and Primitive Data Types](https://github.com/RichardDanielOliva/java-learning-wiki/wiki/Generics-and-Primitive-Data-Types)
   * Using varargs
   * The substitution principle
   * Wildcards 
