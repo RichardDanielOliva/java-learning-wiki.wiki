@@ -5,8 +5,8 @@ This page describes the next topics:
 * [Generic in Java](https://github.com/RichardDanielOliva/java-learning-wiki/wiki/Generic-in-Java)
   * [The substitution principle](https://github.com/RichardDanielOliva/java-learning-wiki/wiki/Substitution-Principle)
   * [Generic methods in Java](https://github.com/RichardDanielOliva/java-learning-wiki/wiki/Generic-methods-in-Java)
-  * Wildcards 
   * [Bounded Type Parameters](https://github.com/RichardDanielOliva/java-learning-wiki/wiki/Bounded-Type-Parameters)
+  * Wildcards 
   * [Generics and Primitive Data Types](https://github.com/RichardDanielOliva/java-learning-wiki/wiki/Generics-and-Primitive-Data-Types)
   * Using varargs
 * Data Structure
