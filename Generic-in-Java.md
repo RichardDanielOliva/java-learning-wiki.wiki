@@ -2,6 +2,8 @@
 
 A generic type is a generic class or interface that is parameterized over types. Type parameters provide a way for you to re-use the same code with different inputs.
 
+Java Generics were introduced in JDK 5.0 with the aim of reducing bugs and adding an extra layer of abstraction over types.
+
 ## Some benefits:
 
 Code that uses generics has many benefits over non-generic code:
