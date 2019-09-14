@@ -13,6 +13,13 @@ public <T extends Number> List<T> fromArrayToList(T[] a) {
 The keyword extends is used here to mean that the type T extends the upper bound in case of a class or implements an upper bound in case of an interface.
 
 To declare an lower bound type (superclasses) we use the keyword **_super_** after the type
+
+```java
+public <T super BigInteger> List<T> fromArrayToList(T[] a) {
+    ...
+}
+```
+
 ***
 
 
