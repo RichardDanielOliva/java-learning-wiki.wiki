@@ -14,8 +14,7 @@ This page describes the next topics:
   * Collection Framework
 * Functional Programming
   * Parallel streams
-* Multithreading
-  * Introduccion
+* (Multithreading)[https://github.com/RichardDanielOliva/java-learning-wiki/wiki/Multithreading]
   * Thread Class
   * Runnable Interfaces
   * Syncronized methods and block
