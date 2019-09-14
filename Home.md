@@ -2,7 +2,7 @@ Welcome to the java-learning-wiki wiki!
 
 This page describes the next topics:
 
-* Generic in Java
+* [Generic in Java](https://github.com/RichardDanielOliva/java-learning-wiki/wiki/Generic-in-Java)
   * Generic methods in Java
   * Using varargs
   * The substitution principle
