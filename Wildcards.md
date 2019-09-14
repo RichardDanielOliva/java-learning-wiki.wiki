@@ -19,7 +19,11 @@ public static void paintAllBuildings(List<? extends Building> buildings) {
     ...
 }
 ```
+## Upper Bounded Wildcards
 
+## Lower Bounded Wildcards
+
+## Guidelines for Wildcard Use
 
 
 ## References
