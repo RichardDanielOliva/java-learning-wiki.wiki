@@ -8,6 +8,7 @@ This page describes the next topics:
   * [Bounded Type Parameters](https://github.com/RichardDanielOliva/java-learning-wiki/wiki/Bounded-Type-Parameters)
   * Wildcards 
   * [Generics and Primitive Data Types](https://github.com/RichardDanielOliva/java-learning-wiki/wiki/Generics-and-Primitive-Data-Types)
+  * Type Erasure
   * Using varargs
 * Data Structure
   * Collection Framework
