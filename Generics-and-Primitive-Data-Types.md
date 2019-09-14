@@ -1,8 +1,3 @@
-## References:
-
-* https://docs.oracle.com/javase/tutorial/java/generics/index.html
-* https://www.baeldung.com/java-generics
-
 A restriction of generics in Java is that the type parameter cannot be a primitive type.
 
 For example, the following doesn't compile:
@@ -46,3 +41,8 @@ int first = ((Integer) list.get(0)).intValue();
 ```
 
 Future versions of Java might allow primitive data types for generics. Project Valhalla aims at improving the way generics are handled. The idea is to implement generics specialization as described in JEP 218.
+
+## References:
+
+* https://docs.oracle.com/javase/tutorial/java/generics/index.html
+* https://www.baeldung.com/java-generics
