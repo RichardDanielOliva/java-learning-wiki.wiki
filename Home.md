@@ -6,7 +6,7 @@ This page describes the next topics:
   * [The substitution principle](https://github.com/RichardDanielOliva/java-learning-wiki/wiki/Substitution-Principle)
   * [Generic methods in Java](https://github.com/RichardDanielOliva/java-learning-wiki/wiki/Generic-methods-in-Java)
   * [Bounded Type Parameters](https://github.com/RichardDanielOliva/java-learning-wiki/wiki/Bounded-Type-Parameters)
-  * Wildcards 
+  * [Wildcards] (https://github.com/RichardDanielOliva/java-learning-wiki/wiki/Wildcards) 
   * [Generics and Primitive Data Types](https://github.com/RichardDanielOliva/java-learning-wiki/wiki/Generics-and-Primitive-Data-Types)
   * Type Erasure
   * Using varargs
