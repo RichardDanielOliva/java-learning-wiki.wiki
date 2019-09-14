@@ -1,0 +1,34 @@
+Welcome to the java-learning-wiki wiki!
+
+This page describes the next topics:
+
+* Generic in Java
+  * Generic methods in Java
+  * Using varargs
+  * The substitution principle
+  * Wildcards 
+* Data Structure
+  * Collection Framework
+* Functional Programming
+  * Parallel streams
+* Multithreading
+  * Introduccion
+  * Thread Class
+  * Runnable Interfaces
+  * Syncronized methods and block
+  * Thread deadlock
+* Input and Output (iI/O)
+  * Reading Console
+  * Reading files: FileReader vs BufferedReader vs Scanner
+  * Writing files
+  * Using try-with-resources with I/O
+* Files and Directories
+  * Creating new File
+  * Working with directories in Java
+  * The Path class
+    * Coping files
+		
+* Modular Programming in Java
+  * Creating a module
+  * Understanding modular structures
+  * Working with multiple modules
