@@ -3,12 +3,12 @@ Welcome to the java-learning-wiki wiki!
 This page describes the next topics:
 
 * [Generic in Java](https://github.com/RichardDanielOliva/java-learning-wiki/wiki/Generic-in-Java)
-  * Generic methods in Java
+  * The substitution principle
+  * [Generic methods in Java](https://github.com/RichardDanielOliva/java-learning-wiki/wiki/Generic-methods-in-Java)
   * [Bounded Type Parameters](https://github.com/RichardDanielOliva/java-learning-wiki/wiki/Bounded-Type-Parameters)
   * [Generics and Primitive Data Types](https://github.com/RichardDanielOliva/java-learning-wiki/wiki/Generics-and-Primitive-Data-Types)
-  * Using varargs
-  * The substitution principle
   * Wildcards 
+  * Using varargs
 * Data Structure
   * Collection Framework
 * Functional Programming
