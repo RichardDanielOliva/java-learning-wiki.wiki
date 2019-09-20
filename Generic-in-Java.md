@@ -1,8 +1,8 @@
 #  Introduction
 
-A generic type is a generic class or interface that is parameterized over types. Type parameters provide a way for you to re-use the same code with different inputs.
+A generic type is a generic **class or interface that is parameterized over types**. Type parameters p**rovide a way for you to re-use the same code with different inputs**.
 
-Java Generics were introduced in JDK 5.0 with the aim of reducing bugs and adding an extra layer of abstraction over types.
+Java Generics were introduced in JDK 5.0 with the aim of reducing bugs and adding an **extra layer of abstraction over types**.
 
 ## Some benefits:
 
@@ -10,7 +10,7 @@ Code that uses generics has many benefits over non-generic code:
 
 * #### Stronger type checks at compile time.
 
-A Java compiler applies strong type checking to generic code and issues errors if the code violates type safety. Fixing compile-time errors is easier than fixing runtime errors, which can be difficult to find.
+A **Java compiler applies strong type checking to generic code and issues errors **if the code violates type safety. **Fixing compile-time errors is easier than fixing runtime errors**, which can be difficult to find.
 
 * #### Elimination of casts.
 
@@ -29,7 +29,7 @@ String s = list.get(0);   // no cast
 ```
 
 * #### Enabling programmers to implement generic algorithms.
-By using generics, programmers can implement generic algorithms that work on collections of different types, can be customized, and are type safe and easier to read.
+By using generics, **programmers can implement generic algorithms that work on collections of different types**, can be customized, and are type safe and easier to read.
 
 ## Example:
 
@@ -46,7 +46,7 @@ public class Box {
 }
 ```
 
-Since its methods accept or return an Object, you are free to pass in whatever you want, provided that it is not one of the primitive types. There is no way to verify, at compile time, how the class is used. One part of the code may place an Integer in the box and expect to get Integers out of it, while another part of the code may mistakenly pass in a String, resulting in a runtime error.
+Since **its methods accept or return an Object, you are free to pass in whatever you want**, provided that it is not one of the primitive types. **There is no way to verify, at compile time, how the class is used**. One part of the code may place an Integer in the box and expect to get Integers out of it, while another part of the code may mistakenly pass in a String, resulting in a runtime error.
 
 #### A Generic Version of the Box Class
 
