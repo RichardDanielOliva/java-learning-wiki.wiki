@@ -3,7 +3,7 @@ Welcome to the java-learning-wiki wiki!
 This page describes the next topics:
 
 * [Generic in Java](https://github.com/RichardDanielOliva/java-learning-wiki/wiki/Generic-in-Java)
-  * [The substitution principle](https://github.com/RichardDanielOliva/java-learning-wiki/wiki/Substitution-Principle)
+  * [The substitution principle](https://github.com/RichardDanielOliva/java-learning-wiki/wiki/Substitution-Principle) uncomplented task: example
   * [Generic methods in Java](https://github.com/RichardDanielOliva/java-learning-wiki/wiki/Generic-methods-in-Java)
   * [Bounded Type Parameters](https://github.com/RichardDanielOliva/java-learning-wiki/wiki/Bounded-Type-Parameters)
   * [Wildcards](https://github.com/RichardDanielOliva/java-learning-wiki/wiki/Wildcards) 
