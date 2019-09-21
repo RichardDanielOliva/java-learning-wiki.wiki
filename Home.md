@@ -9,7 +9,7 @@ This page describes the next topics:
   * [Wildcards](https://github.com/RichardDanielOliva/java-learning-wiki/wiki/Wildcards) 
   * [Generics and Primitive Data Types](https://github.com/RichardDanielOliva/java-learning-wiki/wiki/Generics-and-Primitive-Data-Types)
   * Type Erasure
-  * Using varargs
+  * [Using varargs](https://github.com/RichardDanielOliva/java-learning-wiki/wiki/Using-varargs)
 * Data Structure
   * Collection Framework
 * Functional Programming
