@@ -11,7 +11,7 @@ This page describes the next topics:
   * Type Erasure
   * [Using varargs](https://github.com/RichardDanielOliva/java-learning-wiki/wiki/Using-varargs)
 * Data Structure
-  * Collection Framework
+  * [Collection Framework](https://github.com/RichardDanielOliva/java-learning-wiki/wiki/Collection-Framework)
 * Functional Programming
   * Parallel streams
 * (Multithreading)[https://github.com/RichardDanielOliva/java-learning-wiki/wiki/Multithreading]
