@@ -12,6 +12,7 @@ The Java Collections Framework provides several general-purpose implementations 
 Each of the general-purpose implementations provides all optional operations contained in its interface.
 
 ## Set Implementations
+![](https://www.arquitecturajava.com/wp-content/uploads/00320.gif)
 
 There are three general-purpose Set implementations — HashSet, TreeSet, and LinkedHashSet. Which of these three to use is generally straightforward. HashSet is much faster than TreeSet (constant-time versus log-time for most operations) but offers no ordering guarantees. If you need to use the operations in the SortedSet interface, or if value-ordered iteration is required, use TreeSet; otherwise, use HashSet. It's a fair bet that you'll end up using HashSet most of the time.
 
@@ -19,6 +20,16 @@ LinkedHashSet is in some sense intermediate between HashSet and TreeSet. Impleme
 
 ## List Implementations
 
+![](https://www.arquitecturajava.com/wp-content/uploads/0049.gif)
+
+* Vector: It is the oldest implementation and exists since the beginning of Java. Today it is used very little because it is a List structure that is always accessed synchronously which in many cases reduces performance.
+
+* ArrayList: It is the most used implementation since it does not oblige to synchronize the access.
+
+* LinkedList: It is an implementation through a double-linked list which allows us a better performance when we insert or remove elements in the middle of the list.
+
+
 ## References
 https://www.journaldev.com/1260/collections-in-java-tutorial
 https://docs.oracle.com/javase/tutorial/collections/implementations/index.html
+https://www.arquitecturajava.com/java-collections-list-vs-set/
