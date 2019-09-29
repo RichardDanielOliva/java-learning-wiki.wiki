@@ -15,7 +15,9 @@ The toArray methods are provided as a bridge between collections and older APIs 
 Iterator interface provides methods to iterate over any Collection. We can get iterator instance from a Collection using iterator method. Iterator takes the place of Enumeration in the Java Collections Framework. Iterators allow the caller to remove elements from the underlying collection during the iteration. Iterators in collection classes implement Iterator Design Pattern.
 
 ## Set Interface
-Set is a collection that cannot contain duplicate elements. This interface models the mathematical set abstraction and is used to represent sets, such as the deck of cards.
+The Set interface defines a collection that cannot contain duplicate elements. This interface contains only the methods inherited from Collection by adding the restriction that duplicate elements are prohibited. It is important to point out that, in order to check whether elements are duplicate elements or not, it is necessary that these elements have correctly implemented the equals and hashCode methods. To check if two Set are equal, it will be checked if all the elements that compose them are equal no matter in the order that these elements occupy.
+
+Translated with www.DeepL.com/Translator
 
 The Java platform contains three general-purpose Set implementations: HashSet, TreeSet, and LinkedHashSet. Set interface doesn’t allow random-access to an element in the Collection. You can use iterator or foreach loop to traverse the elements of a Set.
 
