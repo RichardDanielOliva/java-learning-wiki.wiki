@@ -12,6 +12,7 @@ This page describes the next topics:
   * [Using varargs](https://github.com/RichardDanielOliva/java-learning-wiki/wiki/Using-varargs)
 * Data Structure
   * [Collection Framework](https://github.com/RichardDanielOliva/java-learning-wiki/wiki/Collection-Framework)
+    * [Java Collections Interfaces]()
 * Functional Programming
   * Parallel streams
 * (Multithreading)[https://github.com/RichardDanielOliva/java-learning-wiki/wiki/Multithreading]
