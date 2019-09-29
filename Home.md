@@ -14,6 +14,7 @@ This page describes the next topics:
   * [Collection Framework](https://github.com/RichardDanielOliva/java-learning-wiki/wiki/Collection-Framework)
     * [Java Collections Interfaces](https://github.com/RichardDanielOliva/java-learning-wiki/wiki/Java-Collections-Interfaces)
     * [Java Collections Implementations (Classes)](https://github.com/RichardDanielOliva/java-learning-wiki/wiki/Java-Collections-Implementations-(Classes))
+    * [The Collections class](https://github.com/RichardDanielOliva/java-learning-wiki/wiki/The-Collections-class)
 * Functional Programming
   * Parallel streams
 * (Multithreading)[https://github.com/RichardDanielOliva/java-learning-wiki/wiki/Multithreading]
