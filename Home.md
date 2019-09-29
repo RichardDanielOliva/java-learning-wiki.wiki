@@ -13,6 +13,7 @@ This page describes the next topics:
 * Data Structure
   * [Collection Framework](https://github.com/RichardDanielOliva/java-learning-wiki/wiki/Collection-Framework)
     * [Java Collections Interfaces]()
+    * [Java Collections Classes]()
 * Functional Programming
   * Parallel streams
 * (Multithreading)[https://github.com/RichardDanielOliva/java-learning-wiki/wiki/Multithreading]
