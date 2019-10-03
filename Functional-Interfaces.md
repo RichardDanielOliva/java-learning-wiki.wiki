@@ -22,7 +22,7 @@ Java SE 8 defines **four (4) large groups of functional interfaces grouped in th
 ## Consumer
 These are those **lambda expressions that accept a single value and do not return any value**.
 
-java
+```java
 
 String message -> System.out.println(message);
 
@@ -30,7 +30,7 @@ String message -> System.out.println(message);
 
 BiConsumer expressions, a special case of consumer expressions, are those that take two values as a parameter and do not return results.
 
-java
+```java
 
 (String key, String value) -> System.out.println("Key: %s, value: %s%n", key, value);
 
