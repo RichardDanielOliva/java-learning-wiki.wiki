@@ -22,10 +22,11 @@ This page describes the next topics:
   * [API Stream]()
      * [Properties and features]()
      * [Instance of a Stream]()
-     * [Data Collections using Stream 1]
+     * [Data Collections using Stream I]
          * [Filtering Results]()
          * [Mapping Results]()
          * [Terminal Operations]()
+     * [Data Collections using Stream II]
      * [Parallel streams]()
 * [Multithreading](https://github.com/RichardDanielOliva/java-learning-wiki/wiki/Multithreading)
   * Thread Class
