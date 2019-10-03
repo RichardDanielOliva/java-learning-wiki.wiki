@@ -48,7 +48,7 @@ In this case they are expressions that do not have parameters but return a resul
 ## Functions
 Expressions that accept an argument and return a value as a result and whose types do not have to be the same.
 
-java
+```java
 
 Order persistedOrder -> persistedOrder.getIdientifier();
 
@@ -56,7 +56,7 @@ Order persistedOrder -> persistedOrder.getIdientifier();
 
 BiFunctions are function type expressions that accept two arguments and return a result.
 
-java
+```java
 
 (Address address, String name) -> new Person(name, address);
 
@@ -65,7 +65,7 @@ java
 #### Unary Operators
 As in the case of Unarios Operators, this is a special case of functions in which the two arguments and the result are of the same type.
 
-java
+```java
 
 (String message, String anotherMesssage) -> message.concat(anotherMessage);
 
@@ -73,7 +73,7 @@ java
 ## Predicate
 These are expressions that accept a parameter and return a logical value.
 
-java
+```java
 
 String message -> message.length > 50
 
