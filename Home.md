@@ -16,8 +16,18 @@ This page describes the next topics:
     * [Java Collections Implementations (Classes)](https://github.com/RichardDanielOliva/java-learning-wiki/wiki/Java-Collections-Implementations-(Classes))
     * [The Collections class](https://github.com/RichardDanielOliva/java-learning-wiki/wiki/The-Collections-class)
 * [Functional Programming in Java](https://github.com/RichardDanielOliva/java-learning-wiki/wiki/Functional-Programming-in-Java)
-  * Parallel streams
-* (Multithreading)[https://github.com/RichardDanielOliva/java-learning-wiki/wiki/Multithreading]
+  * [Lambda Expression]()
+  * [Functional Interfaces]()
+  * [Method Reference]()
+  * [API Stream]()
+     * [Properties and features]()
+     * [Instance of a Stream]()
+     * [Data Collections using Stream 1]
+         * [Filtering Results]()
+         * [Mapping Results]()
+         * [Terminal Operations]()
+     * [Parallel streams]()
+* [Multithreading](https://github.com/RichardDanielOliva/java-learning-wiki/wiki/Multithreading)
   * Thread Class
   * Runnable Interfaces
   * Syncronized methods and block
